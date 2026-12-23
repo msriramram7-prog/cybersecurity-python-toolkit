@@ -1,0 +1,21 @@
+{
+    "created_at": "2026-12-23T11:42:23.140880",
+    "target_dir": "/home/kali/projects/fim_guard/target_dir",
+    "files": {
+        "security.policy": {
+            "sha256": "0854d7e3a25637a8c0589e0481b9b0503fdd2f6c7530c44006d3929a37c55680",
+            "size": 19,
+            "mode": "0o664"
+        },
+        "server.cfg": {
+            "sha256": "12071717c3c5926d784dfb5f27997744c519651479c1aac9b4ce62762dad51cf",
+            "size": 9,
+            "mode": "0o664"
+        },
+        "users.conf": {
+            "sha256": "38a11322635a7901a96bfa4b0d5ccbde5214f1a76ae76a2883289a0668eb8466",
+            "size": 22,
+            "mode": "0o664"
+        }
+    }
+}

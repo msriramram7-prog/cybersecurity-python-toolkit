@@ -1,0 +1,19 @@
+{
+    "timestamp": "2026-12-23T11:03:56.316962",
+    "host": "127.0.0.1",
+    "open_ports": [],
+    "header_analysis": {
+        "url": "https://example.com",
+        "status": 200,
+        "headers": {},
+        "missing": [
+            "Strict-Transport-Security",
+            "Content-Security-Policy",
+            "X-Frame-Options",
+            "X-Content-Type-Options",
+            "Referrer-Policy",
+            "Permissions-Policy"
+        ],
+        "grade": "F"
+    }
+}
