@@ -1,20 +1,25 @@
-# Cybersecurity Python Toolkit
+# 🛡️ Cybersecurity Python Toolkit
 
-A collection of hands-on CLI security tools built in Python covering Recon, Log Analysis, and Host Security.
+![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
+![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-557C94?logo=kalilinux&logoColor=white)
+![Status](https://img.shields.io/badge/Status-Active-success)
 
-## Tools Included
+A collection of hands-on CLI security tools built in **Python** covering **Recon**, **Log Analysis**, and **Host Security**.
 
-### 1. Argus Mini (`argus_mini/argus.py`)
-Multi-threaded HTTP security header analyzer and port scanner.
-- **Usage:** `./argus.py -u https://example.com -H 127.0.0.1 -p 20-100,443,8080 -o report.json`
+---
 
-### 2. LogWatch (`logwatch/logwatch.py`)
-SSH authentication log analyzer and brute-force attack detector using regex.
-- **Usage:** `./logwatch.py -f auth.log -t 3 -o alerts.json`
+## 🧰 Tools Included
 
-### 3. FIM Guard (`fim_guard/fim_guard.py`)
-SHA-256 File Integrity Monitor with baseline snapshotting, diff detection, and live watch mode.
-- **Usage:**
-  - `./fim_guard.py init -d target_dir -b baseline.json`
-  - `./fim_guard.py check -d target_dir -b baseline.json`
-  - `./fim_guard.py watch -d target_dir -b baseline.json -i 3`
+| Tool | File | Category | Description |
+| :--- | :--- | :--- | :--- |
+| **Argus Mini** | `argus_mini/argus.py` | Recon | Multi-threaded HTTP security header analyzer and port scanner |
+| **LogWatch** | `logwatch/logwatch.py` | Log Analysis | SSH authentication log analyzer and brute-force attack detector using regex |
+| **FIM Guard** | `fim_guard/fim_guard.py` | Host Security | SHA-256 File Integrity Monitor with baseline snapshotting, diff detection, and live watch mode |
+
+---
+
+## 🚀 Getting Started
+
+```bash
+git clone [https://github.com/msriramram7-prog/cybersecurity-python-toolkit.git](https://github.com/msriramram7-prog/cybersecurity-python-toolkit.git)
+cd cybersecurity-python-toolkit
