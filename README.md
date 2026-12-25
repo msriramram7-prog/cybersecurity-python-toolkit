@@ -16,11 +16,11 @@ A collection of hands-on CLI security tools built in **Python** covering **Recon
 | **LogWatch** | `logwatch/logwatch.py` | Log Analysis | SSH authentication log analyzer and brute-force attack detector using regex |
 | **FIM Guard** | `fim_guard/fim_guard.py` | Host Security | SHA-256 File Integrity Monitor with baseline snapshotting, diff detection, and live watch mode |
 | **Port Scout** | `port_scout/port_scout.py` | Recon | Fast multi-threaded TCP port scanner and service banner grabber |
+| **Sub Recon** | `sub_recon/sub_recon.py` | Recon | Fast multi-threaded DNS subdomain enumerator with wordlist and JSON export |
 
 ---
 
 ## 🚀 Getting Started
 
 ```bash
-git clone https://github.com/msriramram7-prog/cybersecurity-python-toolkit.git
-cd cybersecurity-python-toolkit
+git clone [https://github.com/msriramram7-prog/cybersecurity-python-toolkit.git](https://github.com/msriramram7-prog/cybersecurity-python-toolkit.git)
