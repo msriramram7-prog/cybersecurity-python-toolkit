@@ -4,7 +4,7 @@
 ![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-557C94?logo=kalilinux&logoColor=white)
 ![Status](https://img.shields.io/badge/Status-Active-success)
 
-A collection of hands-on CLI security tools built in **Python** covering **Recon**, **Log Analysis**, **Host Security**, and **Password Security**.
+A collection of hands-on CLI security tools built in **Python** covering **Recon**, **Log Analysis**, **Host Security**, **Password Security**, and **Network Security**.
 
 ---
 
@@ -18,6 +18,7 @@ A collection of hands-on CLI security tools built in **Python** covering **Recon
 | **Port Scout** | `port_scout/port_scout.py` | Recon | Fast multi-threaded TCP port scanner and service banner grabber |
 | **Sub Recon** | `sub_recon/sub_recon.py` | Recon | Fast multi-threaded DNS subdomain enumerator with wordlist and JSON export |
 | **Hash Scout** | `hash_scout/hash_scout.py` | Password Security | Hash identifier and dictionary cracker supporting MD5, SHA-1, SHA-256, and SHA-512 |
+| **Net Watch** | `net_watch/net_watch.py` | Network Security | Lightweight raw packet sniffer and traffic analyzer supporting TCP, UDP, and ICMP filtering |
 
 ---
 
