@@ -1,29 +1,91 @@
-# 🛡️ Cybersecurity Python Toolkit
 
-![Python](https://img.shields.io/badge/Python-3.x-blue?logo=python&logoColor=white)
-![Platform](https://img.shields.io/badge/Platform-Kali%20Linux-557C94?logo=kalilinux&logoColor=white)
-![Status](https://img.shields.io/badge/Status-Active-success)
+# Cybersecurity Python Toolkit
 
-A collection of hands-on CLI security tools built in **Python** covering **Recon**, **Log Analysis**, **Host Security**, **Password Security**, and **Network Security**.
+A collection of **8 lightweight, zero-dependency Python CLI tools** built for reconnaissance, log analysis, host integrity monitoring, password auditing, network packet inspection, and SSL/TLS analysis.
 
 ---
 
-## 🧰 Tools Included
+## Tools Overview
 
-| Tool | File | Category | Description |
+| Tool | Path | Category | Description |
 | :--- | :--- | :--- | :--- |
-| **Argus Mini** | `argus_mini/argus.py` | Recon | Multi-threaded HTTP security header analyzer and port scanner |
-| **LogWatch** | `logwatch/logwatch.py` | Log Analysis | SSH authentication log analyzer and brute-force attack detector using regex |
-| **FIM Guard** | `fim_guard/fim_guard.py` | Host Security | SHA-256 File Integrity Monitor with baseline snapshotting, diff detection, and live watch mode |
-| **Port Scout** | `port_scout/port_scout.py` | Recon | Fast multi-threaded TCP port scanner and service banner grabber |
-| **Sub Recon** | `sub_recon/sub_recon.py` | Recon | Fast multi-threaded DNS subdomain enumerator with wordlist and JSON export |
+| **Argus Mini** | `argus_mini/argus.py` | Recon | HTTP security header analyzer and multi-threaded port scanner |
+| **LogWatch** | `logwatch/logwatch.py` | Log Analysis | SSH `auth.log` analyzer for detecting repeated failed logins and brute-force attempts with JSON alert export |
+| **FIM Guard** | `fim_guard/fim_guard.py` | Host Security | File integrity monitor using SHA-256 hash baselines and live watch mode to detect added, modified, or deleted files |
+| **Port Scout** | `port_scout/port_scout.py` | Recon | Fast multi-threaded TCP port scanner with service banner grabbing |
+| **Sub Recon** | `sub_recon/sub_recon.py` | Recon | Wordlist-based DNS subdomain enumerator with JSON output |
 | **Hash Scout** | `hash_scout/hash_scout.py` | Password Security | Hash identifier and dictionary cracker supporting MD5, SHA-1, SHA-256, and SHA-512 |
 | **Net Watch** | `net_watch/net_watch.py` | Network Security | Lightweight raw packet sniffer and traffic analyzer supporting TCP, UDP, and ICMP filtering |
+| **SSL Check** | `ssl_check/ssl_check.py` | Web/Crypto Security | Lightweight SSL/TLS certificate, expiry date, issuer, TLS version, and cipher suite analyzer |
 
 ---
 
-## 🚀 Getting Started
+## Requirements
 
+* **Python 3.x** (uses only the Python Standard Library — no external `pip` packages required)
+* Linux (Kali/Ubuntu) recommended for `net_watch` (raw sockets require `sudo`)
+
+---
+
+## Usage Examples
+
+### 1. Argus Mini (`argus_mini/argus.py`)
+Check HTTP security headers and scan common ports.
 ```bash
-git clone [https://github.com/msriramram7-prog/cybersecurity-python-toolkit.git](https://github.com/msriramram7-prog/cybersecurity-python-toolkit.git)
-cd cybersecurity-python-toolkit
+python3 argus_mini/argus.py
+```
+
+### 2. LogWatch (`logwatch/logwatch.py`)
+Parse SSH auth logs to detect brute-force attempts and export JSON alerts.
+```bash
+python3 logwatch/logwatch.py
+```
+
+### 3. FIM Guard (`fim_guard/fim_guard.py`)
+Create a SHA-256 baseline and monitor files for unauthorized changes.
+```bash
+python3 fim_guard/fim_guard.py
+```
+
+### 4. Port Scout (`port_scout/port_scout.py`)
+Scan open TCP ports and grab service banners.
+```bash
+python3 port_scout/port_scout.py
+```
+
+### 5. Sub Recon (`sub_recon/sub_recon.py`)
+Enumerate subdomains for a target domain using a wordlist.
+```bash
+python3 sub_recon/sub_recon.py
+```
+
+### 6. Hash Scout (`hash_scout/hash_scout.py`)
+Identify hash algorithms and test passwords using a dictionary wordlist.
+```bash
+python3 hash_scout/hash_scout.py
+```
+
+### 7. Net Watch (`net_watch/net_watch.py`)
+Capture and inspect live IPv4 packets (requires root privileges).
+```bash
+sudo python3 net_watch/net_watch.py
+```
+
+### 8. SSL Check (`ssl_check/ssl_check.py`)
+Analyze SSL/TLS certificates, expiry dates, TLS versions, and cipher suites.
+```bash
+python3 ssl_check/ssl_check.py -d github.com
+```
+
+---
+
+## Disclaimer
+
+This toolkit is intended strictly for **educational purposes, defensive security auditing, and authorized testing** on systems you own or have explicit permission to test.
+
+---
+
+## Author
+
+**Sriram M**  
+GitHub: [msriramram7-prog](https://github.com/msriramram7-prog)
