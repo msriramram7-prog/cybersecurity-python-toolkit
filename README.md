@@ -1,7 +1,6 @@
-
 # Cybersecurity Python Toolkit
 
-A collection of **8 lightweight, zero-dependency Python CLI tools** built for reconnaissance, log analysis, host integrity monitoring, password auditing, network packet inspection, and SSL/TLS analysis.
+A collection of **9 lightweight, zero-dependency Python CLI tools** built for reconnaissance, log analysis, host integrity monitoring, password auditing, network packet inspection, SSL/TLS analysis, and web directory scanning.
 
 ---
 
@@ -17,6 +16,7 @@ A collection of **8 lightweight, zero-dependency Python CLI tools** built for re
 | **Hash Scout** | `hash_scout/hash_scout.py` | Password Security | Hash identifier and dictionary cracker supporting MD5, SHA-1, SHA-256, and SHA-512 |
 | **Net Watch** | `net_watch/net_watch.py` | Network Security | Lightweight raw packet sniffer and traffic analyzer supporting TCP, UDP, and ICMP filtering |
 | **SSL Check** | `ssl_check/ssl_check.py` | Web/Crypto Security | Lightweight SSL/TLS certificate, expiry date, issuer, TLS version, and cipher suite analyzer |
+| **Dir Scout** | `dir_scout/dir_scout.py` | Web Recon | Multi-threaded web directory and file scanner with custom wordlist support |
 
 ---
 
@@ -24,6 +24,15 @@ A collection of **8 lightweight, zero-dependency Python CLI tools** built for re
 
 * **Python 3.x** (uses only the Python Standard Library — no external `pip` packages required)
 * Linux (Kali/Ubuntu) recommended for `net_watch` (raw sockets require `sudo`)
+
+---
+
+## Quick Start (Master Menu)
+
+Launch all 9 tools from a single interactive menu:
+```bash
+python3 toolkit.py
+```
 
 ---
 
@@ -75,6 +84,12 @@ sudo python3 net_watch/net_watch.py
 Analyze SSL/TLS certificates, expiry dates, TLS versions, and cipher suites.
 ```bash
 python3 ssl_check/ssl_check.py -d github.com
+```
+
+### 9. Dir Scout (`dir_scout/dir_scout.py`)
+Scan hidden web directories and files using default or custom wordlists.
+```bash
+python3 dir_scout/dir_scout.py -u [https://example.com](https://example.com)
 ```
 
 ---
