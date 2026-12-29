@@ -15,6 +15,7 @@ TOOLS = {
     "7": ("Net Watch (Raw Packet Sniffer - sudo)", "net_watch/net_watch.py", True),
     "8": ("SSL Check (SSL/TLS Cert Analyzer)", "ssl_check/ssl_check.py", False),
     "9": ("Dir Scout (Web Directory Scanner)", "dir_scout/dir_scout.py", False),
+    "10": ("ARP Watch (ARP Table & Spoofing Detector)", "arp_watch/arp_watch.py", False),
 }
 
 
@@ -52,14 +53,14 @@ def run_tool(choice):
 def main():
     while True:
         print_banner()
-        choice = input("Select a tool [0-9]: ").strip()
+        choice = input("Select a tool [0-10]: ").strip()
         if choice == "0":
             print("Bye!")
             break
         elif choice in TOOLS:
             run_tool(choice)
         else:
-            print("[!] Invalid choice. Please enter a number from 0 to 9.")
+            print("[!] Invalid choice. Please enter a number from 0 to 10.")
 
 
 if __name__ == "__main__":
