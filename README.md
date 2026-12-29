@@ -1,6 +1,6 @@
 # Cybersecurity Python Toolkit
 
-A collection of **9 lightweight, zero-dependency Python CLI tools** built for reconnaissance, log analysis, host integrity monitoring, password auditing, network packet inspection, SSL/TLS analysis, and web directory scanning.
+A collection of **10 lightweight, zero-dependency Python CLI tools** built for reconnaissance, log analysis, host integrity monitoring, password auditing, network packet inspection, SSL/TLS analysis, web directory scanning, and ARP spoofing detection.
 
 ---
 
@@ -17,19 +17,20 @@ A collection of **9 lightweight, zero-dependency Python CLI tools** built for re
 | **Net Watch** | `net_watch/net_watch.py` | Network Security | Lightweight raw packet sniffer and traffic analyzer supporting TCP, UDP, and ICMP filtering |
 | **SSL Check** | `ssl_check/ssl_check.py` | Web/Crypto Security | Lightweight SSL/TLS certificate, expiry date, issuer, TLS version, and cipher suite analyzer |
 | **Dir Scout** | `dir_scout/dir_scout.py` | Web Recon | Multi-threaded web directory and file scanner with custom wordlist support |
+| **ARP Watch** | `arp_watch/arp_watch.py` | Network Defense | Linux ARP table viewer and duplicate MAC / spoofing detector with live watch mode |
 
 ---
 
 ## Requirements
 
 * **Python 3.x** (uses only the Python Standard Library — no external `pip` packages required)
-* Linux (Kali/Ubuntu) recommended for `net_watch` (raw sockets require `sudo`)
+* Linux (Kali/Ubuntu) recommended for `net_watch` (raw sockets require `sudo`) and `arp_watch` (reads `/proc/net/arp`)
 
 ---
 
 ## Quick Start (Master Menu)
 
-Launch all 9 tools from a single interactive menu:
+Launch all 10 tools from a single interactive menu:
 ```bash
 python3 toolkit.py
 ```
@@ -90,6 +91,12 @@ python3 ssl_check/ssl_check.py -d github.com
 Scan hidden web directories and files using default or custom wordlists.
 ```bash
 python3 dir_scout/dir_scout.py -u [https://example.com](https://example.com)
+```
+
+### 10. ARP Watch (`arp_watch/arp_watch.py`)
+Inspect the local ARP table and detect duplicate MAC addresses or spoofing attempts.
+```bash
+python3 arp_watch/arp_watch.py -w
 ```
 
 ---
